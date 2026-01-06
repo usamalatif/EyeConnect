@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EyeConnect</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="../assets/icons/icon48.png" alt="EyeConnect" class="logo">
+      <h1>EyeConnect</h1>
+    </div>
+
+    <div class="main-toggle">
+      <label class="switch">
+        <input type="checkbox" id="enableToggle" checked>
+        <span class="slider"></span>
+      </label>
+      <span id="statusText">Enabled</span>
+    </div>
+
+    <div class="settings">
+      <div class="setting-group">
+        <label for="intensitySlider">Correction Intensity</label>
+        <div class="slider-container">
+          <input type="range" id="intensitySlider" min="0" max="100" value="70">
+          <span id="intensityValue">70%</span>
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <label for="qualitySelect">Processing Quality</label>
+        <select id="qualitySelect">
+          <option value="low">Low (Better Performance)</option>
+          <option value="medium" selected>Medium (Balanced)</option>
+          <option value="high">High (Better Quality)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <span class="stat-label">FPS</span>
+        <span id="fpsValue" class="stat-value">--</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Latency</span>
+        <span id="latencyValue" class="stat-value">--</span>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>Works with: Google Meet, Zoom, Teams</p>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
